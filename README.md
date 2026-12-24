@@ -140,6 +140,35 @@ var me = Developer{
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+<h3>💻 LiteCode</h3>
+
+<img src="https://img.shields.io/badge/JAVA-BACKEND-F89820?style=flat-square&logo=openjdk&logoColor=white"/>
+
+<p>Платформа для решения алгоритмических задач. В браузере можно написать код, проверить его на своих данных и отправить на автоматическую проверку.</p>
+
+<ul>
+<li>Каталог задач с отметками о решённых задачах</li>
+<li>Запуск кода на примерах и пользовательских тестах</li>
+<li>Проверка решений на полном наборе тестов через отдельный сервис</li>
+<li>История отправок с результатами проверки</li>
+<li>Сравнение времени выполнения и расхода памяти с другими успешными решениями</li>
+<li>Вход через OAuth 2.0 и авторизация по JWT</li>
+</ul>
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,spring,postgres&theme=dark"/>
+</p>
+
+<a href="https://github.com/Daisy32411/LiteCode">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-F89820?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
 
 <td width="50%" valign="top">
 
